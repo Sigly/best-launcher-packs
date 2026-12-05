@@ -1,0 +1,5 @@
+{
+  "enabled": true,
+  "cooldownTicks": 36000,
+  "accelerationSeconds": 600.0
+}
