@@ -1,0 +1,5 @@
+{
+  "allowGlobalWeatherChange": true,
+  "announceWeatherChange": true,
+  "contactTransformation": true
+}

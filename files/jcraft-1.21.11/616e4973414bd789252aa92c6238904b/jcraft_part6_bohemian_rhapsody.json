@@ -1,0 +1,9 @@
+{
+  "domainEnabled": true,
+  "lethalFatesForPlayers": true,
+  "maxCharactersPerPlayer": 6,
+  "maxCharactersPerWorld": 40,
+  "spawnIntervalTicks": 40,
+  "titanTerrainDamage": false,
+  "starbreakerBlockDamage": true
+}
