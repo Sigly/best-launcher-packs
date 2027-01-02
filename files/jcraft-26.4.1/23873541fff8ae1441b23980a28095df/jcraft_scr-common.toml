@@ -1,0 +1,15 @@
+[rome]
+	#Only players and their Stands can break Rome: no explosions, fire or mob Stands. Mobs never grief it or pick up items there.
+	protection = true
+
+[mechanics]
+	#Silver Chariot Requiem's Ultimate turns some sleeping mobs into their variants for a while.
+	ultimate_mutates = true
+	#Mobs that JCraft gives a Stand when they spawn can also get Silver Chariot Requiem (as one more Stand in the pool).
+	mobs_get_requiem = false
+	#How far Silver Chariot Requiem hits while it is the Arrow Guardian, in blocks.
+	#Range: 1.0 ~ 12.0
+	guardian_reach = 4.0
+	#Radius of the circles the Arrow Guardian walks around its user, in blocks.
+	#Range: 1.5 ~ 12.0
+	guardian_orbit = 4.0

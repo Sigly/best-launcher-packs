@@ -1,0 +1,8 @@
+{
+  "shootingStarIntervalSeconds": 9.0,
+  "maxShootingStars": 2,
+  "starTravelDegrees": 42.0,
+  "starTailDegrees": 18.0,
+  "starWidthDegrees": 0.45,
+  "starLifetimeTicks": 30
+}

@@ -1,0 +1,21 @@
+{
+  "desertTempleChestChance": 0.044557207795633214,
+  "jungleTempleChestChance": 0.0871290708247231,
+  "suspiciousSandChance": 0.01,
+  "endCityChestChance": 0.04,
+  "malignEnergyChance": 0.01,
+  "malignEnergyPerLooting": 0.005,
+  "heartBandExtraTimeStopTicks": 20,
+  "temporalPearlRange": 20.0,
+  "riftKeyChestChance": 0.02,
+  "riftKeyOpenTicks": 600,
+  "naturalRiftChancePerMinute": 0.004,
+  "naturalRiftLifeTicks": 6000,
+  "naturalRiftMinDistance": 8,
+  "naturalRiftMaxDistance": 32,
+  "holyCrossTradeChance": 0.1,
+  "holyCrossPrice": 56,
+  "focusSlow": 0.3,
+  "riftParticlesPerTick": 1,
+  "pearlParticlesPerTick": 2
+}

@@ -1,0 +1,20 @@
+[fog]
+	#Drifting fog particles in Rome (turn off for more FPS).
+	particles = true
+	#How far you can see inside Rome's fog, in blocks.
+	#Range: 8 ~ 128
+	distance = 32
+	#Fog veil drawn over the screen in Rome when a shader pack is on (shaders ignore normal fog). 0 = off.
+	#Range: 0 ~ 90
+	shader_veil = 45
+	#Opacity of the distance-based fog when a shader pack is active. 0 = off.
+	#Range: 0 ~ 100
+	shader_depth = 90
+
+[music]
+	#Rome's own music in its fog (uses the Music volume).
+	enabled = true
+
+[stand]
+	#The long shadow under Silver Chariot Requiem.
+	shadow = true

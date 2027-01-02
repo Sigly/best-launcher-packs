@@ -1,0 +1,883 @@
+{
+    "version": "1.0.0",
+    "rss": "",
+    "servers": [
+        {
+            "id": "jcraft-26.4.1",
+            "name": "JCraft Infinity",
+            "description": "J-Craft with the Part 2 to Part 9 stand add-ons.",
+            "icon": "https://sigly.github.io/best-launcher-packs/files/jcraft-26.4.1/5d215ef2b656e77ec22e4b7c2419cd27/jcraft-icon.png",
+            "version": "2.5.0",
+            "gameServers": [
+                {
+                    "name": "Survival",
+                    "address": "46.110.9.4:25566"
+                }
+            ],
+            "notes": "# JCraft Infinity 2.5.0\n2 January 2027.\n\n## Pillar Men quests\n- Pillar Men give quests themselves now; they no longer have quest boards.\n- They only deal with Pillar Men, Perfect Lifeforms, Anubis users, or players who have earned plenty of reputation from quests.\n- A glowing \"?\" floats over one with a quest for you, and a glowing \"!\" over anyone with an urgent request. Both bob and pulse.\n\n## Quests\n- Many more quests: villagers ask for work that fits their job, and some are richer or poorer than others.\n- Monster quests depend on what is actually nearby.\n- Urgent requests pay better and raise your standing with that villager for good, which improves their trades.\n- Dropping a quest you took, or killing villagers, costs reputation.\n- Tracked quests show on the left of the screen and in your inventory, with counts and coordinates.\n- No more chat messages about reputation or urgent requests.\n\n## New items\n- Seal of Good Will: a rare quest reward.\n- Scroll Case: carries quest papers, and can be upgraded from copper up to diamond.\n- Royal Bell: calls the villagers to the board with better-paying, shorter quests.\n\n## Changes and fixes\n- Disc cases now need to be surrounded on all eight sides when crafted.\n- Fixed the server log line \"standing on air\" when walking off a ledge or down stairs.\n\n## Also in 2.4\n## Auras\n- Without an Ancient Pendant, your aura is an outline in your stand's colour again. The Ki pendant keeps the Ki look.\n\n## Also added in 2.4\n### New stands\n- Bastet, Beach Boy and Soft Machine.\n\n### New and changed items\n- New Ancient Pendant: Ki. It replaces the Outlined pendant, which is gone.\n- New Brown meteorite core, Living Ruby, Echo Block and Block of Pure Aja.\n- The Worthy Soul item is gone.\n\n### Stands\n- The Green Baby has to learn to trust you: crouch, meet its eyes and let it come to you.\n- Ascending now needs DIO's Diary in your inventory.\n- Kraft Work: riders are carried along with the things it moves.\n\n### Quests\n- Lost items are their own items, and quest notices hang on one side of the board.\n- Finished quests are marked and point you to where to claim them. Urgent villagers show a \"!\" overhead.\n- Quests can be claimed for longer, dead notices crumble, and there is no limit on notices per board.\n- Missing animals and people are out in the world and walk back to town once you find them.\n- Fixed a telescope quest that couldn't be handed in.\n\n### Fixes\n- You can hit things again while wearing Oasis.\n- Anubis is drawn and sheathed with the mode key (Z), and your hits with it no longer leave you with mining fatigue.\n- Fewer server console messages on ordinary landings.\n\n### Extras\n- Litematica (building schematics) is now available as an optional extra, off by default.\n\n# JCraft Infinity 2.3.0\n1 January 2027.\n\n### Villages\n- Your standing with a village now rises as you do quests and favours there, and slowly over time.\n- Better standing means better trades: more items for the same emeralds, and cheaper prices.\n- Villages no longer hold a bad reputation against you. Wanted posters for stealing, hurting villagers or breaking boards are gone.\n- Sickness quests are gone. Ignoring a villager no longer harms them or turns them.\n- You can see villagers' names when you are close to them.\n\n# JCraft Infinity 2.2.1\n1 January 2027.\n\n### Fixes\n- On a server, the move icons now show all of your stand's moves, not only the ones cooling down. \"Keep cooldown icons\" must be on in the J-Craft settings to see them while idle.\n\n# JCraft Infinity 2.2.0\n1 January 2027.\n\n### Achievements\n- A new J-Craft advancement tab with 32 advancements. Earning one is announced to the server.\n- Only one genuine Red Stone of Aja can be made in a world. Every other one is a Pure Aja. The genuine stone can't be put in containers; only a player can carry it.\n\n### Combat\n- Time stop: you can now hit a frozen target more than once.\n- Guns, stand revolvers and shooting Cyborg parts show their damage under their name.\n\n### Fixes\n- Harvest: ending a recall no longer crashes the server.\n\n# JCraft Infinity 2.1.0\n31 December 2026.\n\n### Main menu\n- A new main menu in the style of All-Star Battle R, with its own menu sounds.\n\n### Quests\n- Village boards hold fewer papers and offer fewer quests. A new paper appears only when a villager needs help, at most five a day, and often none.\n- Quests come in rarities, from common copper and iron up to rare netherite. Harder ones appear as the world gets older.\n- Quest rewards are smaller, with tiered loot bags and small geodes.\n- No limit on how many quests you can take.\n- Putting a quest back: click the board it came from to see why it isn't finished, then click again. Sneak-clicking does it in one.\n- Urgent Requests now tell their own story, and troubles you ignore grow worse.\n- Village errands that completed themselves are gone.\n- Enya's errands now have a time limit.\n\n### Items and loot\n- Guns now need Gun Parts or Advanced Gun Parts to craft. Find them in German bases, shipwrecks and mineshafts, or rarely in vaults.\n- Bruford can drop the Ratty Wig. Tarkus can drop the Devil's Helmet and the Heavy Gloves, which swing slower and hit harder.\n- Pluck and Luck now hold and sound like normal swords.\n- Strong and Steady are removed, including ones you already own.\n- Drop chances for several rare items are retuned.\n- Crafting recipes for Cyborg parts at the Engineering Bench, with new icons.\n\n### Stands and time stop\n- Star Platinum: The World's time stop no longer grows with use on the server: it is always 5 seconds.\n- Star Platinum learns to stop time much more slowly on its own (on the server). Fighting within 15 blocks of a user of The World or Star Platinum: The World teaches it far faster.\n- Without a stand, you no longer hear stand sounds. Voice lines are still heard.\n- C-Moon has new effects, including for moving in stopped time.\n- Hermit Purple: fixes to the camera divination and the vine cooldown.\n- Shrinking stands now shrink your stand too.\n- Man in the Mirror's mirror world looks smoother, and people in it only show through a reflective block.\n\n### World and mobs\n- Bruford roams, and his dash attack looks right.\n- Newly generated dragon chambers hold more vampires.\n- The Underworld plane has ochre froglights and more varied passengers.\n- Cellbound Hollow no longer plays extra cave sounds.\n\n### Fixes\n- Dashing moves you again.\n- Knockback, launches and pushes from stand moves now affect players.\n- Dragon's Dream's text and compass now clear.\n- Heaven's Door and Moody Blues menus can be clicked, and number keys work.\n- The Cybernetic Modifications Bench has three slots and makes you a Cyborg, not a Brawler.\n- A delayed toss with an empty hand no longer throws flint.\n- The aromatized effect has its icon.\n- Time erase draws correctly.\n\n# JCraft Infinity 2.0.0\n30 December 2026.\n\n### Minecraft 26.4.1\n- JCraft Infinity now runs on Minecraft 26.4.1.\n- J-Craft is now three mods: JCraft Core, Old Universe and Alternate Universe.\n- JEI is included, so you can look up items and recipes in game.\n\n### New stands\n- Bad Company: command a toy-sized army from a drone view, like a strategy game, with soldiers, green berets, snipers, tanks and helicopters.\n- Emperor: a six-shot revolver whose bullets curve, home and turn back.\n- Green Day: rotting spores, and a body that comes apart to strike and hide.\n- Heaven's Door: turn people into books, read their life and write commands into them.\n- Kraft Work: freeze whatever you touch, store up hits, then let it fly.\n- Man in the Mirror: pull targets into the mirror world without their stand or gear.\n- Moody Blues: replay the past minute, wear other people's faces and leave decoys.\n- Oasis: turn the ground to mud and swim through it.\n- Ratt: a dart that melts what it hits.\n- Sex Pistols: six tiny gunmen who kick your bullets round corners. Feed them. There is no No. 4.\n- The Grateful Dead: age everything around you. Keep ice handy.\n- Tower of Gray: a tiny, very fast stag beetle you can fly yourself.\n- Killer Queen: Stray Cat, a Killer Queen with a cat in its stomach.\n- Some new stands come with extra looks to find.\n\n### Cyborg\n- Your body is now built from parts you can swap, 25 of them, from Mantis Blades to Firework Boosters.\n- You start with no parts. The Cybernetic Modifications Bench makes you a Cyborg and strips your old parts.\n- Build parts at the Engineering Bench, found in German labs. The materials are rare.\n\n### Pillar Men and bosses\n- New bosses: the Air General, the Flame Emperor and a Light Mode Pillar Man.\n- Mode hearts can be converted at a crafting table: Wind to Earth, Fire to Water, Light to Dark.\n- The Flame Emperor's poison, Certain Death, stays after he dies. Only his ring cures it, and the ring is used up.\n- A server setting can stop sunlight from turning Pillar Men to stone.\n\n### Combat\n- A thin block line sits in the middle of the screen while your stand is out and you block or recover.\n- A guarding stand now stops ordinary punches, and they drain your guard instead of your health.\n- Timed abilities show the seconds left.\n- Mobs with stands fight the way their stand should, and try to stay alive.\n- Highway Star's chase is fixed.\n- Training dummies: armored, reinforced lab and target versions.\n\n### Sounds\n- New ability sounds for Red Hot Chili Pepper, Bad Company, Wamuu, Esidisi, Kars and Stroheim.\n- Echoes Act 3 has new voice lines and hit sounds.\n- Achtung Baby has new sounds.\n\n### Auras\n- 16 Ancient Pendants and a set of Meteorite Cores change the shape and colour of your aura.\n- New and reworked auras, including Floral, Heavenly, Binary, Genius, Origami, Cloud and Seer, plus Coral and Blood colours.\n- Outlined auras now trail behind you as you move.\n- Your aura shows on you by default. /jaura changes that.\n\n### Village quest boards\n- Villages have a real quest board in every wood type, with papers you can read and take down.\n- Errands, deliveries, missing friends, night watches and bounties.\n- Villagers pin and remove notices, and deliveries go to their homes.\n- Villages bring their own troubles. Ignore them and they get worse.\n- Some villagers will run up with an Urgent Request.\n- Take what is not yours and the village will remember.\n- Some notices are only for certain people, specs or Stand users.\n\n### Enya the Hag\n- She now trades from a room in a woodland mansion and hangs errands on her own board.\n- Her errands are the only source of tarot cards, and even then they are rare.\n- She can be killed. Think twice.\n\n### The night sky\n- Cameras, instant cameras, film, filters and telescopic lenses: photograph hundreds of objects in space.\n- Fill your Cosmic Album, study photos in the Photo Analyzer and check the Night Analyzer for special sky events.\n- New advancements for stargazers.\n- Hermit Purple can take a spirit photograph of another player.\n\n### New places\n- The Cellbound Hollow, with its own wood and boats, and piranhas in the water.\n- The Astral Splay, reached through a Rift opened with a Rift Key.\n- German research bases.\n- The Ebony Vault, which needs its own key.\n\n### Items\n- 13 wearable accessories, including Jotaro's cap and chain, Joseph's hat and scarf, and Mista's hat. They are very rare drops from chests, some Stand users and quests.\n- New treasures, among them the Holy Cross, the Destiny Pendant, the Temporal Pearl and the Crest of Light.\n- Steel balls can be dyed in 16 colours.\n- Many item textures redrawn to sit better with Minecraft's style.\n- Memory Discs and Stand discs have new pictures.\n- Pages of DIO's Diary, disc cases, loot bags and more.\n- Move descriptions and effect tooltips: /stand about shows what each move does, with its damage, stun and cooldown.\n\n### How the server progresses\n- The world opens in three eras: Overworld, then Nether, then End.\n- Final-form evolutions come only after the End.\n- Stands are unique: once one is taken, nobody else can draw it.\n- New Universe stands are locked for now.\n- Stand arrows are harder to make.\n- Plain Memory Discs come only from chests. Only Whitesnake can keep a disc, and each of its discs works once.\n- Boxing Gloves and Holsters cost more to craft.\n\n### Legendary skins\n- Some skins have to be earned. How is up to you to find out.\n\n### Screen\n- Spoken lines no longer appear as captions.\n- J-Craft's move icons, resource bars and pop-up messages are hidden.\n- Guns show their name and ammo in the bottom right.\n\n### Removed\n- The character costume pieces, replaced by the new accessories.\n- Character spawn eggs, the Plankton Vial, the Wrecking Ball and the Cyborg Action Kit.\n- For now: Ripple'd Wine, Rippled Whiskey and the Ghost spec.\n\n### Fixes\n- Fixed a crash with disguises, a crash with the gas can, and a \"Network Protocol Error\" when joining.\n\n# JCraft Infinity 1.4.0\n5 December 2026.\n\n### Gold Experience Requiem: Return to Zero\n- Everything since the first press happens again backwards, then the saved state is restored exactly.\n- Victims replay what they did: movement, looking around, jumping, crouching, arm swings, the exact items held and worn, and their stand's attacks.\n- The world within 64 blocks of the first press replays too: broken blocks rebuild, placed blocks disappear, killed mobs and players get back up, wounds heal over, dropped and newly spawned things vanish, and chest contents return.\n- Particles retrace their paths and sounds play backwards.\n- The replay runs at real speed and reaches back up to 1 minute. Victims cannot act or be hurt during it. The GER user stays free.\n\n### Mandom\n- New ultimate, \"Welcome... to the world of man.\" (60 second cooldown): anchors the moment, then rewinds by itself after 6 seconds. Dying during it plays the voice line, and you come back at the anchored spot.\n- Rewind moved to special 1. Utility also rewinds while a countdown runs.\n- Anyone caught in a countdown who dies is held until the rewind brings them back. If the countdown ends without one, they die then. A held Mandom user can rewind, or give up with the ultimate.\n\n# JCraft Infinity 1.3.1\n4 December 2026.\n\n### Mandom\n- Next to no cooldowns: Countdown and Rewind are free again after 0.3 seconds (was 6, and 30 for Countdown), and Rewind can follow Countdown after 1 second (was 6).\n\n# JCraft Infinity 1.3.0\n4 December 2026.\n\n### Hunger Games / Survival Games\n- The supply drop chest is white with a purple star on top. The cornucopia stays orange.\n- Every supply drop now holds one of Luck, Pluck, Strong, Steady, a Steel Ball, a mace, or a diamond or netherite spear, plus 8 to 16 wind charges.\n- Loot chests can hold spears (wooden to diamond, better in better chests), wind charges (uncommon and up), Steel Balls, Luck and Pluck (rare and up), and Strong, Steady and the mace (epic and cornucopia).\n- Nothing already in the loot became rarer.\n\n### Swords\n- Luck, Pluck, Strong and Steady have new models.\n- Strong and Steady are greatswords: carried over the shoulder in two hands, with a slash from the shoulder across the body. With something in the off hand they are held one-handed.\n\n### Guns\n- A new, larger set of gun sounds, with several firing sounds for each gun and separate reload sounds.\n\n### Gold Experience Requiem: Return to Zero\n- The second press no longer snaps victims back. They replay what they did since the first press, backwards: walking, jumping, looking around, crouching, arm swings, held items and their stand's attack animations.\n- Their saved state (health, effects, hunger and so on) is restored once the replay ends. The GER user stays free the whole time.\n- While replaying, victims cannot move, look, attack or use anything, and cannot be hurt.\n- Up to 10 seconds of actions play back at real speed. Longer setups play faster so the replay never exceeds 10 seconds; only the last minute is replayed.\n\n### Mandom\n- Rewind now puts the area back as it was when the countdown started (64 blocks): chest, furnace and other container contents (looted chests go back to unopened with the same loot), blocks, plant growth, dropped items, XP orbs, mobs (killed ones come back) and anything newly spawned or placed.\n- Players caught in the countdown, including ones who walk in later, get back their inventory and armour, item durability, used items, ender chest, hunger and saturation, experience, health, effects with their timers, item cooldowns, and stand and spec.\n- Not rewound: time of day, weather and stand cooldowns.\n- Fixed: blocks broken in some ways (mined by stands or the game's own block breaking) were not restored.\n- Fixed: when many blocks changed at once (area fills, tree growth, explosions and the like), some of them were not rewound. Broken blocks come back and placed blocks go away.\n- Putting Mandom away no longer throws away the countdown: call it back before the 30 seconds run out and Rewind still works.\n- With the \"Mandom affects blocks\" setting off, containers, inventories, items and mobs are left alone too.\n\n### Time stops\n- A player whose screen is frozen also hears nothing during the time stop except it starting (and menu clicks). That includes music and the \"time resumes\" line. Sounds that were already playing pause and carry on afterwards.\n- Only someone whose stand can stop time sees what happens in stopped time (The World, Star Platinum: The World, Shadow The World, The World Over Heaven, The World: High Voltage, or a Star Platinum that has learned it). For everyone else caught in it, the screen freezes on that moment until time resumes. Menus still open. Creative and spectator players are not affected.\n- A player using time stop resistance to move in stopped time can see for as long as they are moving.\n- The \"time resumes\" sound now plays as time actually resumes, whatever the time stop's length, for The World, Star Platinum, Star Platinum: The World, Shadow The World, The World Over Heaven and The World: High Voltage. A time stop that is cut short plays a short ending.\n\n### Part 6 fixes\n- Cooldowns that never applied now work: Jumpin' Jack Flash (maneuver, dome), Weather Report (forecast, pilot), Heavy Weather (ozone, determination, ultimate), Green Green Grass of Home and Yo-Yo Ma (pilot), Diver Down (drag), Stone Free (swing, tether).\n- Highway to Hell's special locks on much more easily: it forgives near misses, keeps the target it found while winding up, and reaches 16 blocks (was 10).\n- Burning Down the House: when the user dies, their doors disappear and everyone in the ghost room is put outside.\n\n### Weapons, shields and stands\n- No stand light attack while holding a melee weapon, ranged weapon or tool in either hand. The attack button uses the item instead. Shields don't count. 20th Century Boy still works its gun.\n- Weapon and tool hits do 35% damage when they land within a tenth of a second of your stand's hit, or while your landed barrage is still running. Stand damage is unchanged.\n- Shields now stop stand and spec attacks from the front. A guard-breaking attack goes through and disables the shield for 5 seconds, as an axe does.\n- A blocking stand takes no damage from ordinary melee hits, arrows or tridents, and gets no block stun from them. An axe hit is still stopped, but you can't stand block for the next 5 seconds.\n- Two-handed guns (and the mounted machine gun): no stand block and no shield.\n- One-handed guns (Revolver, Peacemaker, Snub Revolver, Pistol): no aiming down sights. The use button raises a shield or your stand's block.\n\n### Achtung Baby\n- Startle, Touch of Nothing and Tantrum no longer turn the user invisible. The user only disappears through Invisibility.\n- Invisibility lasts up to 20 seconds (was 60), cooldown 30 seconds (was 15). Hitting something still ends it.\n\n### The Lock\n- A fully grown lock no longer freezes you in place. You keep a fifth of your speed and jump.\n- Each weight slows and lowers jump by 8% (was 10%).\n- Each weight lengthens cooldowns half as much as before.\n- Damage thrown back at the locked player: 15 / 20 / 30 / 40% (was 20 / 35 / 50 / 70%).\n- Lock timers run for 3 seconds (was 2).\n- Ultimate grows the lock 2 times after it appears (was 5).\n- A lock that gets no new timer for 20 seconds loses a weight every 5 seconds until it falls off.\n\n### Other stands made weaker\n- Red Hot Chili Pepper: Discharge max damage 30 to 18, cooldown 3.5 to 7 seconds, wet bonus 1.6x to 1.3x. Water blast max 22 to 16. Throw impact max 24 to 14. Carry damage max 24 to 16.\n- Enigma: Paper Shredder ultimate cooldown 35 to 45 seconds. Shredder item damage to a paper player 30 to 18.\n- Pearl Jam: Scrape cooldown 1.5 to 5 seconds.\n- Dragon's Dream: unlucky strike on players 60 to 14.\n- Bohemian Rhapsody: anchor barrage total 40 to 24, anvil 24 to 16.\n- Kiss: revenge combo total 30 to 20.\n- Diver Down: heavy damage 14 to 11, cooldown 2 to 4 seconds.\n- Cream: barrage now has a 6 second cooldown. Aerial Assault (half-ball barrage) damage 7 to 5, now with a 5 second cooldown.\n- Shadow The World: barrage now has a 4 second cooldown.\n- Star Platinum: The World: time stop cooldown 30 to 45 seconds.\n- The World Over Heaven: reality overwrite cooldown 18 to 24 seconds.\n- Whitesnake: take stand disc cooldown 24 to 60 seconds, give stand disc 20 to 30 seconds.\n- Mandom: countdown cooldown 0.3 to 30 seconds.\n- Aerosmith: gun damage per hit 2 to 1.4.\n- Killer Queen (Alternate Universe): triple Sheer Heart Attack cooldown 30 to 45 seconds. Explosive dash 9 to 12 seconds.\n\n### Stands made stronger\n- Hermit Purple: grapple 3 to 5 damage, pull 2.5 to 4, vine whip ultimate 9 to 14 with cooldown 35 to 30 seconds.\n- Jumpin' Jack Flash: light 3.5 to 4.5, crouch light 3 to 3.5, heavy 6 to 8, crouch heavy 5 to 6, barrage 0.5 to 0.7 per hit.\n- Planet Waves: light 2.8 to 4, crouch light 2 to 3, heavy 4.8 to 6.\n- Jail House Lock: light 2 to 3.5, heavy 7.5 to 9.\n- Magician's Red: heavy 3 to 5, flamethrower 0.4 to 0.55 per hit.\n- Cinderella: light damage 4 to 5, cooldown 1.1 to 0.75 seconds.\n\n# JCraft Infinity 1.2.0\n4 December 2026.\n\n### Guns\n- Revolver holds 8 rounds.\n- Peacemaker holds 6, fires more slowly and hits harder.\n- Snub Revolver holds 6, fires faster and hits as hard as the Revolver.\n- Each kind of gun has its own sounds: firing, a round hitting the ground, hitting someone, and flying past.\n- You hear a confirmation sound when your round hits, higher for a headshot.\n\n### Controls\n- With a gun in hand, reload takes priority over the heavy attack.\n- Opening or using something takes priority over stand block.\n- A blocking stand stops bullets.\n\n### Stands\n- Highway to Hell's link ends when the stand is taken away or put away with the summon key. A user who dies still takes the target.\n- Wonder of U cannot be obtained.\n\n### Commands\n- /stand cleareffects [targets] removes all active stand effects and status effects. With no targets it does everyone and ends time stops.\n\n### Hunger Games / Survival Games\n- Loot chests are coloured by rarity: gray common, green uncommon, blue rare, purple epic, orange legendary (cornucopia and supply drops).\n- Guns are rarer in chests and supply drops, handguns less so than the rest.\n\n# JCraft Infinity 1.1.0\n3 December 2026. Changes since the last launcher pack.\n\n### New stands\n- Part 3: The World: High Voltage.\n- Part 4: Harvest and Love Deluxe.\n- Part 5: Silver Chariot Requiem (with its music discs and Rome) and White Album.\n- Part 7: Tusk Acts 1 to 4, D4C: Love Train, 20th Century Boy and Catch the Rainbow.\n- Part 8: Soft & Wet, Soft & Wet: Go Beyond, Wonder of U and Killer Queen (Alternate Universe).\n- Part 9: November Rain.\n\n### New packs and content\n- Stand packs for Parts 2, 7, 8 and 9 join the Part 3 to 6 packs.\n- Pillar Man and Spin specs, and Atum.\n- Extra items, mobs and NPCs, including tarot and Egyptian god cards, memory discs for every vanilla mob, Enyaba and the vampire horse.\n- The new food and drinks can be ordered from Pearl Jam.\n- Polished blocks are now part of J-Craft.\n- Rippled Whiskey grants Spin.\n- Add-on items are on the J-Craft creative tabs, with a Stands/Evolution tab for stand and evolution items.\n\n### Guns\n- New gun mod: JoJo Guns, with ammo, suppressors and a mounted machine gun.\n- It replaces J-Craft's own revolver, Peacemaker and bullets. Ones you already carry turn into the new ones.\n- Revolvers made by a stand still wear away and cannot be reloaded.\n- The Sniper Rifle moved from Part 6 into JoJo Guns.\n- Ammo icons are based on J-Craft's bullet.\n- Flash, smoke and bullet trails come out of the barrel.\n- A pistol comes up when fired from the hip in third person.\n- 20th Century Boy's rapid fire and speedload work with the new guns.\n\n### Stand changes\n- Hold the Stand Modifier key to switch Echoes and Tusk acts. Echoes arrows give Act 0.\n- Tusk acts have no unlock requirements.\n- Tusk comes from the Saint's left arm and D4C from the Saint's heart, never from random draws.\n- Press your own time stop while frozen in someone else's to move in theirs.\n- Harvest: Swarm Carrier has you lying on your back with the units underneath, and it steps up one block.\n- Harvest: both special variants show an effect meter.\n- Love Deluxe: the barrage no longer leaves loose hair in the air.\n- Weather Report has a new look.\n\n### Weapons, shields and stands\n- No stand light attack while holding a weapon or tool in either hand. Shields don't count. 20th Century Boy still works its gun.\n- Weapon hits do 35% damage when they land together with your stand's hit or during your landed barrage.\n- Shields stop stand and spec attacks from the front. A guard-breaking attack or an axe disables the shield for 5 seconds.\n- A blocking stand takes no damage from ordinary melee, arrows or tridents. After an axe hit you can't stand block for 5 seconds.\n- Two-handed guns and the mounted machine gun: no stand block and no shield.\n- Revolver, Peacemaker, Snub Revolver and Pistol: no aiming down sights. The use button raises your shield or stand block.\n\n### Balance: weaker\n- Red Hot Chili Pepper: Discharge max damage 30 to 18, cooldown 3.5 to 7 seconds, wet bonus 1.6x to 1.3x. Water blast max 22 to 16. Throw impact max 24 to 14. Carry damage max 24 to 16.\n- Achtung Baby: attacks no longer turn you invisible. Invisibility lasts up to 20 seconds (was 60), cooldown 30 seconds (was 15).\n- The Lock: a full lock no longer freezes you. Less slowing, shorter cooldown penalty, less returned damage (15 / 20 / 30 / 40%), 3 second timers, ultimate grows it 2 times, and an unfed lock wears off.\n- Enigma: ultimate cooldown 35 to 45 seconds, shredder damage 30 to 18.\n- Pearl Jam: Scrape cooldown 1.5 to 5 seconds.\n- Dragon's Dream: unlucky strike on players 60 to 14.\n- Bohemian Rhapsody: anchor barrage 40 to 24, anvil 24 to 16.\n- Kiss: revenge combo 30 to 20.\n- Diver Down: heavy damage 14 to 11, cooldown 2 to 4 seconds.\n- Cream: barrage has a 6 second cooldown. Aerial Assault damage 7 to 5, cooldown 5 seconds.\n- Shadow The World: barrage has a 4 second cooldown.\n- Star Platinum: The World: time stop cooldown 30 to 45 seconds.\n- The World Over Heaven: reality overwrite cooldown 18 to 24 seconds.\n- Whitesnake: take disc cooldown 24 to 60 seconds, give disc 20 to 30 seconds.\n- Mandom: countdown cooldown 0.3 to 30 seconds.\n- Aerosmith: gun damage per hit 2 to 1.4.\n- Killer Queen (Alternate Universe): triple Sheer Heart Attack cooldown 30 to 45 seconds, explosive dash 9 to 12 seconds.\n\n### Balance: stronger\n- Hermit Purple: grapple 3 to 5, pull 2.5 to 4, vine whip ultimate 9 to 14 with cooldown 35 to 30 seconds.\n- Jumpin' Jack Flash: light 3.5 to 4.5, crouch light 3 to 3.5, heavy 6 to 8, crouch heavy 5 to 6, barrage 0.5 to 0.7 per hit.\n- Planet Waves: light 2.8 to 4, crouch light 2 to 3, heavy 4.8 to 6.\n- Jail House Lock: light 2 to 3.5, heavy 7.5 to 9.\n- Magician's Red: heavy 3 to 5, flamethrower 0.4 to 0.55 per hit.\n- Cinderella: light 4 to 5, cooldown 1.1 to 0.75 seconds.\n\n### Hunger Games / Survival Games\n- Echoes and Tusk acts evolve every 3.5 minutes during a match.\n- The new guns, their ammo and Rippled Whiskey are in the loot. J-Craft's old guns are gone from it.\n- Heavy Weather and Superfly are not in the loot.\n\n### Removed\n- Cinderella's Parlor, the add-on's extra stand skins and Wonder of U's mountable Calamity Car.\n- Time Stop Overhaul's barrage clash and Joestar Blood.\n\n### Credits\nCommunity add-ons ported to Minecraft 1.21.11 and changed for this pack, used with their authors' permission.\n- Subsetgaming: JCraft Additions, Tusk, Spin, 20th Century Boy, D4C: Love Train.\n- Subsetgaming and Rec0rd: Killer Queen (Alternate Universe), The World: High Voltage.\n- Subsetgaming and NachoBruzoni: November Rain. With SteelValor: Soft & Wet.\n- FlamingPlayz: Silver Chariot Requiem, Time Stop Overhaul.\n- fabiu: Atum. Arsik: Polished blocks. baolong: White Album.\n- JCraft Development Team: Pillar Man.\n- The authors of JCraft Extras, Wonder of U and Rainbow Catcher, and of the Weather Report model.\n",
+            "banner": "https://sigly.github.io/best-launcher-packs/files/jcraft-26.4.1/4f85bbc2d9dc708d44e347fb2fa6a877/jcraft-banner.jpg",
+            "address": "46.110.9.4:25566",
+            "minecraftVersion": "26.4.1",
+            "mainServer": true,
+            "autoconnect": false,
+            "javaOptions": {
+                "ram": {
+                    "minimum": 3072,
+                    "recommended": 4096
+                },
+                "supported": ">=25.x",
+                "suggestedMajor": 25
+            },
+            "modules": [
+                {
+                    "id": "net.fabricmc:fabric-loader:0.20.1",
+                    "name": "Fabric Loader",
+                    "artifact": {
+                        "size": 1988880,
+                        "MD5": "2e3dc8eebfde75fc8078c931090cd46f",
+                        "url": "https://maven.fabricmc.net/net/fabricmc/fabric-loader/0.20.1/fabric-loader-0.20.1.jar"
+                    },
+                    "type": "Fabric",
+                    "subModules": [
+                        {
+                            "id": "26.4.1-fabric-0.20.1",
+                            "name": "Fabric version manifest",
+                            "type": "VersionManifest",
+                            "artifact": {
+                                "size": 289,
+                                "MD5": "9d4e3a041dcc2de47fa52fc18807657d",
+                                "url": "https://sigly.github.io/best-launcher-packs/files/jcraft-26.4.1/9d4e3a041dcc2de47fa52fc18807657d/26.4.1-fabric-0.20.1.json"
+                            }
+                        },
+                        {
+                            "id": "org.ow2.asm:asm:9.10.1",
+                            "name": "asm",
+                            "artifact": {
+                                "size": 126151,
+                                "MD5": "9cb72080438acf27f2607002e1444a7b",
+                                "url": "https://maven.fabricmc.net/org/ow2/asm/asm/9.10.1/asm-9.10.1.jar"
+                            },
+                            "type": "Library"
+                        },
+                        {
+                            "id": "org.ow2.asm:asm-analysis:9.10.1",
+                            "name": "asm-analysis",
+                            "artifact": {
+                                "size": 35140,
+                                "MD5": "6dd9011ec87f65e4b2e14e938c4118e4",
+                                "url": "https://maven.fabricmc.net/org/ow2/asm/asm-analysis/9.10.1/asm-analysis-9.10.1.jar"
+                            },
+                            "type": "Library"
+                        },
+                        {
+                            "id": "org.ow2.asm:asm-commons:9.10.1",
+                            "name": "asm-commons",
+                            "artifact": {
+                                "size": 74840,
+                                "MD5": "8eee0b1bdd046baf472eb83dd5e6bb44",
+                                "url": "https://maven.fabricmc.net/org/ow2/asm/asm-commons/9.10.1/asm-commons-9.10.1.jar"
+                            },
+                            "type": "Library"
+                        },
+                        {
+                            "id": "org.ow2.asm:asm-tree:9.10.1",
+                            "name": "asm-tree",
+                            "artifact": {
+                                "size": 51958,
+                                "MD5": "62541e1dc62331408ef31317555bf4fa",
+                                "url": "https://maven.fabricmc.net/org/ow2/asm/asm-tree/9.10.1/asm-tree-9.10.1.jar"
+                            },
+                            "type": "Library"
+                        },
+                        {
+                            "id": "org.ow2.asm:asm-util:9.10.1",
+                            "name": "asm-util",
+                            "artifact": {
+                                "size": 95628,
+                                "MD5": "d0892ecb209867805e7d2418e5dc6c42",
+                                "url": "https://maven.fabricmc.net/org/ow2/asm/asm-util/9.10.1/asm-util-9.10.1.jar"
+                            },
+                            "type": "Library"
+                        },
+                        {
+                            "id": "net.fabricmc:sponge-mixin:0.17.5+mixin.0.8.7",
+                            "name": "sponge-mixin",
+                            "artifact": {
+                                "size": 1551593,
+                                "MD5": "5fd69fb11801c52d88a854ffe05eb839",
+                                "url": "https://maven.fabricmc.net/net/fabricmc/sponge-mixin/0.17.5%2Bmixin.0.8.7/sponge-mixin-0.17.5%2Bmixin.0.8.7.jar"
+                            },
+                            "type": "Library"
+                        }
+                    ]
+                },
+                {
+                    "id": "pack.jcraft-26.4.1:PlayerAnimationLibMerged:1.3.1+mc.26.x@jar",
+                    "name": "PlayerAnimationLibMerged",
+                    "type": "FabricMod",
+                    "artifact": {
+                        "size": 1496932,
+                        "MD5": "8193e7c1839b36580b957e1e927f4902",
+                        "url": "https://sigly.github.io/best-launcher-packs/files/jcraft-26.4.1/8193e7c1839b36580b957e1e927f4902/PlayerAnimationLibMerged-1.3.1%2Bmc.26.x.jar",
+                        "path": "jcraft-26.4.1/PlayerAnimationLibMerged-1.3.1+mc.26.x.jar"
+                    }
+                },
+                {
+                    "id": "pack.jcraft-26.4.1:exposure:25.4.1@jar",
+                    "name": "exposure",
+                    "type": "FabricMod",
+                    "artifact": {
+                        "size": 1859978,
+                        "MD5": "9ce804dbd2cdbba4dd8b71cd7069df63",
+                        "url": "https://sigly.github.io/best-launcher-packs/files/jcraft-26.4.1/9ce804dbd2cdbba4dd8b71cd7069df63/exposure-25.4.1.jar",
+                        "path": "jcraft-26.4.1/exposure-25.4.1.jar"
+                    }
+                },
+                {
+                    "id": "pack.jcraft-26.4.1:fabric-api:0.170.1+26.4.1@jar",
+                    "name": "fabric-api",
+                    "type": "FabricMod",
+                    "artifact": {
+                        "size": 1846734,
+                        "MD5": "723a9f032f46f7e9d1e059334633a9a7",
+                        "url": "https://sigly.github.io/best-launcher-packs/files/jcraft-26.4.1/723a9f032f46f7e9d1e059334633a9a7/fabric-api-0.170.1%2B26.4.1.jar",
+                        "path": "jcraft-26.4.1/fabric-api-0.170.1+26.4.1.jar"
+                    }
+                },
+                {
+                    "id": "pack.jcraft-26.4.1:forgeconfigapiport-v26.4.4-mc26.4.x+fabric:1@jar",
+                    "name": "forgeconfigapiport-v26.4.4-mc26.4.x+fabric",
+                    "type": "FabricMod",
+                    "artifact": {
+                        "size": 608186,
+                        "MD5": "4b8ec523c2cea8134397af67ce520148",
+                        "url": "https://sigly.github.io/best-launcher-packs/files/jcraft-26.4.1/4b8ec523c2cea8134397af67ce520148/forgeconfigapiport-v26.4.4-mc26.4.x%2Bfabric.jar",
+                        "path": "jcraft-26.4.1/forgeconfigapiport-v26.4.4-mc26.4.x+fabric.jar"
+                    }
+                },
+                {
+                    "id": "pack.jcraft-26.4.1:jcraft_alternate_universe:1.0.0+mc26.4.1@jar",
+                    "name": "jcraft_alternate_universe",
+                    "type": "FabricMod",
+                    "artifact": {
+                        "size": 17049941,
+                        "MD5": "7e2b0efb3da69982d1316f13da9eff08",
+                        "url": "https://sigly.github.io/best-launcher-packs/files/jcraft-26.4.1/7e2b0efb3da69982d1316f13da9eff08/jcraft_alternate_universe-1.0.0%2Bmc26.4.1.jar",
+                        "path": "jcraft-26.4.1/jcraft_alternate_universe-1.0.0+mc26.4.1.jar"
+                    }
+                },
+                {
+                    "id": "pack.jcraft-26.4.1:jcraft_core:0.18.1+mc26.4.1@jar",
+                    "name": "jcraft_core",
+                    "type": "FabricMod",
+                    "artifact": {
+                        "size": 60112057,
+                        "MD5": "dc0918bf50ffc02936125d8202937578",
+                        "url": "https://sigly.github.io/best-launcher-packs/files/jcraft-26.4.1/dc0918bf50ffc02936125d8202937578/jcraft_core-0.18.1%2Bmc26.4.1.jar",
+                        "path": "jcraft-26.4.1/jcraft_core-0.18.1+mc26.4.1.jar"
+                    }
+                },
+                {
+                    "id": "pack.jcraft-26.4.1:jcraft_old_universe:1.0.0+mc26.4.1@jar",
+                    "name": "jcraft_old_universe",
+                    "type": "FabricMod",
+                    "artifact": {
+                        "size": 62617033,
+                        "MD5": "7717ddfa4635042a7ea2d77f1d3dede9",
+                        "url": "https://sigly.github.io/best-launcher-packs/files/jcraft-26.4.1/7717ddfa4635042a7ea2d77f1d3dede9/jcraft_old_universe-1.0.0%2Bmc26.4.1.jar",
+                        "path": "jcraft-26.4.1/jcraft_old_universe-1.0.0+mc26.4.1.jar"
+                    }
+                },
+                {
+                    "id": "pack.jcraft-26.4.1:jei:26.4.1-fabric-32.5.0.18@jar",
+                    "name": "jei",
+                    "type": "FabricMod",
+                    "artifact": {
+                        "size": 7172571,
+                        "MD5": "59c9d513d40ae69af75d76ad284e8934",
+                        "url": "https://sigly.github.io/best-launcher-packs/files/jcraft-26.4.1/59c9d513d40ae69af75d76ad284e8934/jei-26.4.1-fabric-32.5.0.18.jar",
+                        "path": "jcraft-26.4.1/jei-26.4.1-fabric-32.5.0.18.jar"
+                    }
+                },
+                {
+                    "id": "pack.jcraft-26.4.1:mezz_config:26.4.1-fabric-0.7.6@jar",
+                    "name": "mezz_config",
+                    "type": "FabricMod",
+                    "artifact": {
+                        "size": 390538,
+                        "MD5": "b71c53a4ce71b9f86b9924960f7ed0ca",
+                        "url": "https://sigly.github.io/best-launcher-packs/files/jcraft-26.4.1/b71c53a4ce71b9f86b9924960f7ed0ca/mezz_config-26.4.1-fabric-0.7.6.jar",
+                        "path": "jcraft-26.4.1/mezz_config-26.4.1-fabric-0.7.6.jar"
+                    }
+                },
+                {
+                    "id": "pack.jcraft-26.4.1.extra:sodium:1@jar",
+                    "name": "Sodium (performance)",
+                    "type": "FabricMod",
+                    "artifact": {
+                        "size": 2228088,
+                        "MD5": "2d5687f3ebe0bf9f4914a994b7ad6d51",
+                        "url": "https://cdn.modrinth.com/data/AANobbMI/versions/Q5eO2uNw/sodium-fabric-0.9.4%2Bmc26.4.jar",
+                        "path": "jcraft-26.4.1/extra/sodium-fabric-0.9.4+mc26.4.jar"
+                    },
+                    "required": {
+                        "value": false,
+                        "def": false
+                    },
+                    "subModules": [
+                        {
+                            "id": "pack.jcraft-26.4.1.extra:iris:1@jar",
+                            "name": "Iris (shaders)",
+                            "type": "FabricMod",
+                            "artifact": {
+                                "size": 3358877,
+                                "MD5": "93ea1137526f295f152d0447a4eb9dde",
+                                "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/nBF8yX1c/iris-fabric-1.12.5%2Bmc26.4.1.jar",
+                                "path": "jcraft-26.4.1/extra/iris-fabric-1.12.5+mc26.4.1.jar"
+                            },
+                            "required": {
+                                "value": false,
+                                "def": false
+                            }
+                        }
+                    ]
+                },
+                {
+                    "id": "pack.jcraft-26.4.1.extra:lithium:1@jar",
+                    "name": "Lithium (performance)",
+                    "type": "FabricMod",
+                    "artifact": {
+                        "size": 926695,
+                        "MD5": "b442dcac2b2ec34a47b54eb70a8079f5",
+                        "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/8yeb3Imo/lithium-fabric-0.27.1%2Bmc26.4.jar",
+                        "path": "jcraft-26.4.1/extra/lithium-fabric-0.27.1+mc26.4.jar"
+                    },
+                    "required": {
+                        "value": false,
+                        "def": false
+                    }
+                },
+                {
+                    "id": "pack.jcraft-26.4.1.extra:ferritecore:1@jar",
+                    "name": "FerriteCore (less memory)",
+                    "type": "FabricMod",
+                    "artifact": {
+                        "size": 72677,
+                        "MD5": "9d96f643cfd220b75f47c94ea56ebc2a",
+                        "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/d5ddUdiB/ferritecore-9.0.0-fabric.jar",
+                        "path": "jcraft-26.4.1/extra/ferritecore-9.0.0-fabric.jar"
+                    },
+                    "required": {
+                        "value": false,
+                        "def": false
+                    }
+                },
+                {
+                    "id": "pack.jcraft-26.4.1.extra:gamma-utils:1@jar",
+                    "name": "Fullbright",
+                    "type": "FabricMod",
+                    "artifact": {
+                        "size": 105990,
+                        "MD5": "9d5642f5a50305aa18bc5e6af1fb172e",
+                        "url": "https://cdn.modrinth.com/data/wdLuzzEP/versions/23ioFWTR/Gamma-Utils-Fabric-3.2.3%2Bmc26.4.jar",
+                        "path": "jcraft-26.4.1/extra/Gamma-Utils-Fabric-3.2.3+mc26.4.jar"
+                    },
+                    "required": {
+                        "value": false,
+                        "def": false
+                    },
+                    "subModules": [
+                        {
+                            "id": "pack.jcraft-26.4.1.extra:cloth-config:1@jar",
+                            "name": "Cloth Config",
+                            "type": "FabricMod",
+                            "artifact": {
+                                "size": 1134145,
+                                "MD5": "ab35484d74ac5e7498561b475719937d",
+                                "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/FFM7lJli/cloth-config-fabric-26.4.173.jar",
+                                "path": "jcraft-26.4.1/extra/cloth-config-fabric-26.4.173.jar"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "id": "pack.jcraft-26.4.1.extra:zoomify:1@jar",
+                    "name": "Zoom",
+                    "type": "FabricMod",
+                    "artifact": {
+                        "size": 580211,
+                        "MD5": "08d507dfe10ec96c85527ecc5116a42b",
+                        "url": "https://cdn.modrinth.com/data/w7ThoJFB/versions/4zz5dAAC/zoomify-2.17.2%2Bmc26.4-universal.jar",
+                        "path": "jcraft-26.4.1/extra/zoomify-2.17.2+mc26.4-universal.jar"
+                    },
+                    "required": {
+                        "value": false,
+                        "def": false
+                    },
+                    "subModules": [
+                        {
+                            "id": "pack.jcraft-26.4.1.extra:yacl:1@jar",
+                            "name": "YACL",
+                            "type": "FabricMod",
+                            "artifact": {
+                                "size": 1127546,
+                                "MD5": "8a01d9b9ae44e0439cd248389880fe61",
+                                "url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/f3Fh91cl/yet_another_config_lib_v3-3.9.12%2B26.4-fabric.jar",
+                                "path": "jcraft-26.4.1/extra/yet_another_config_lib_v3-3.9.12+26.4-fabric.jar"
+                            }
+                        },
+                        {
+                            "id": "pack.jcraft-26.4.1.extra:fabric-language-kotlin:1@jar",
+                            "name": "Fabric Language Kotlin",
+                            "type": "FabricMod",
+                            "artifact": {
+                                "size": 8344584,
+                                "MD5": "0a699de3d7d3314b1d7362c6224a8bc0",
+                                "url": "https://cdn.modrinth.com/data/Ha28R6CL/versions/5gm6MHc3/fabric-language-kotlin-1.14.4%2Bkotlin.2.5.0.jar",
+                                "path": "jcraft-26.4.1/extra/fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "id": "pack.jcraft-26.4.1.extra:litematica:1@jar",
+                    "name": "Litematica (building schematics)",
+                    "type": "FabricMod",
+                    "artifact": {
+                        "size": 2085418,
+                        "MD5": "5116880991ab26aebeaaa3b046b9e9a8",
+                        "url": "https://cdn.modrinth.com/data/bEpr0Arc/versions/grGye6UL/litematica-fabric-26.4.1-0.30.3.jar",
+                        "path": "jcraft-26.4.1/extra/litematica-fabric-26.4.1-0.30.3.jar"
+                    },
+                    "required": {
+                        "value": false,
+                        "def": false
+                    },
+                    "subModules": [
+                        {
+                            "id": "pack.jcraft-26.4.1.extra:malilib:1@jar",
+                            "name": "MaLiLib",
+                            "type": "FabricMod",
+                            "artifact": {
+                                "size": 2183651,
+                                "MD5": "c1437828845a0688039354b34cb74195",
+                                "url": "https://cdn.modrinth.com/data/GcWjdA9I/versions/2j9AnLrn/malilib-fabric-26.4.1-0.31.2.jar",
+                                "path": "jcraft-26.4.1/extra/malilib-fabric-26.4.1-0.31.2.jar"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "id": "config/astralsplay.json",
+                    "name": "astralsplay.json",
+                    "type": "File",
+                    "artifact": {
+                        "size": 176,
+                        "url": "https://sigly.github.io/best-launcher-packs/files/jcraft-26.4.1/a008f87478c8d83967ea5875a269b7ee/astralsplay.json",
+                        "path": "config/astralsplay.json"
+                    }
+                },
+                {
+                    "id": "config/cardinal-components-api.properties",
+                    "name": "cardinal-components-api.properties",
+                    "type": "File",
+                    "artifact": {
+                        "size": 452,
+                        "url": "https://sigly.github.io/best-launcher-packs/files/jcraft-26.4.1/7a5c42bb5538c774652ad99f2a3b0078/cardinal-components-api.properties",
+                        "path": "config/cardinal-components-api.properties"
+                    }
+                },
+                {
+                    "id": "config/exposure-client.toml",
+                    "name": "exposure-client.toml",
+                    "type": "File",
+                    "artifact": {
+                        "size": 7689,
+                        "url": "https://sigly.github.io/best-launcher-packs/files/jcraft-26.4.1/a8903ce41896dd367086e2073107de65/exposure-client.toml",
+                        "path": "config/exposure-client.toml"
+                    }
+                },
+                {
+                    "id": "config/exposure-local.toml",
+                    "name": "exposure-local.toml",
+                    "type": "File",
+                    "artifact": {
+                        "size": 351,
+                        "url": "https://sigly.github.io/best-launcher-packs/files/jcraft-26.4.1/9da3fa9738c035a7d8097322f5d7ea7c/exposure-local.toml",
+                        "path": "config/exposure-local.toml"
+                    }
+                },
+                {
+                    "id": "config/exposure-synced.toml",
+                    "name": "exposure-synced.toml",
+                    "type": "File",
+                    "artifact": {
+                        "size": 5376,
+                        "url": "https://sigly.github.io/best-launcher-packs/files/jcraft-26.4.1/5ee848a4e3a2c3dab21353b9e74b7ec7/exposure-synced.toml",
+                        "path": "config/exposure-synced.toml"
+                    }
+                },
+                {
+                    "id": "config/exposure_space.json",
+                    "name": "exposure_space.json",
+                    "type": "File",
+                    "artifact": {
+                        "size": 400,
+                        "url": "https://sigly.github.io/best-launcher-packs/files/jcraft-26.4.1/601f9463c7d8dc7ba9de6802570958af/exposure_space.json",
+                        "path": "config/exposure_space.json"
+                    }
+                },
+                {
+                    "id": "config/fabric/indigo-renderer.properties",
+                    "name": "indigo-renderer.properties",
+                    "type": "File",
+                    "artifact": {
+                        "size": 271,
+                        "url": "https://sigly.github.io/best-launcher-packs/files/jcraft-26.4.1/35e4994f028eff97c21f4e76d5c5f504/indigo-renderer.properties",
+                        "path": "config/fabric/indigo-renderer.properties"
+                    }
+                },
+                {
+                    "id": "config/forgeconfigapiport.toml",
+                    "name": "forgeconfigapiport.toml",
+                    "type": "File",
+                    "artifact": {
+                        "size": 522,
+                        "url": "https://sigly.github.io/best-launcher-packs/files/jcraft-26.4.1/85622e0bdfbae8b225248c9a8f2cf5b4/forgeconfigapiport.toml",
+                        "path": "config/forgeconfigapiport.toml"
+                    }
+                },
+                {
+                    "id": "config/jcraft.json5",
+                    "name": "jcraft.json5",
+                    "type": "File",
+                    "artifact": {
+                        "size": 612,
+                        "url": "https://sigly.github.io/best-launcher-packs/files/jcraft-26.4.1/a793f992de124ddde92e9c571105e98a/jcraft.json5",
+                        "path": "config/jcraft.json5"
+                    }
+                },
+                {
+                    "id": "config/jcraft_additions-client.json",
+                    "name": "jcraft_additions-client.json",
+                    "type": "File",
+                    "artifact": {
+                        "size": 619,
+                        "url": "https://sigly.github.io/best-launcher-packs/files/jcraft-26.4.1/a6f43d478188c02f1f3a7b42d55c4898/jcraft_additions-client.json",
+                        "path": "config/jcraft_additions-client.json"
+                    }
+                },
+                {
+                    "id": "config/jcraft_core/events/example_event.json.txt",
+                    "name": "example_event.json.txt",
+                    "type": "File",
+                    "artifact": {
+                        "size": 176,
+                        "url": "https://sigly.github.io/best-launcher-packs/files/jcraft-26.4.1/de2e24926ba36b55b38c6535c1805fdd/example_event.json.txt",
+                        "path": "config/jcraft_core/events/example_event.json.txt"
+                    }
+                },
+                {
+                    "id": "config/jcraft_core/events/README.txt",
+                    "name": "README.txt",
+                    "type": "File",
+                    "artifact": {
+                        "size": 421,
+                        "url": "https://sigly.github.io/best-launcher-packs/files/jcraft-26.4.1/2c5af95ce1c8dbcb3c4e418a62b16ed8/README.txt",
+                        "path": "config/jcraft_core/events/README.txt"
+                    }
+                },
+                {
+                    "id": "config/jcraft_core/objects/example_comet.json.txt",
+                    "name": "example_comet.json.txt",
+                    "type": "File",
+                    "artifact": {
+                        "size": 445,
+                        "url": "https://sigly.github.io/best-launcher-packs/files/jcraft-26.4.1/69123d3570fdea2f26369203e2fee4e7/example_comet.json.txt",
+                        "path": "config/jcraft_core/objects/example_comet.json.txt"
+                    }
+                },
+                {
+                    "id": "config/jcraft_core/README.txt",
+                    "name": "README.txt",
+                    "type": "File",
+                    "artifact": {
+                        "size": 391,
+                        "url": "https://sigly.github.io/best-launcher-packs/files/jcraft-26.4.1/260942fa2cfb040888a2c7dd60333311/README.txt",
+                        "path": "config/jcraft_core/README.txt"
+                    }
+                },
+                {
+                    "id": "config/jcraft_core-client.toml",
+                    "name": "jcraft_core-client.toml",
+                    "type": "File",
+                    "artifact": {
+                        "size": 591,
+                        "url": "https://sigly.github.io/best-launcher-packs/files/jcraft-26.4.1/2f3f0f1953b22880158aede5e3675bb3/jcraft_core-client.toml",
+                        "path": "config/jcraft_core-client.toml"
+                    }
+                },
+                {
+                    "id": "config/jcraft_core-server.toml",
+                    "name": "jcraft_core-server.toml",
+                    "type": "File",
+                    "artifact": {
+                        "size": 436,
+                        "url": "https://sigly.github.io/best-launcher-packs/files/jcraft-26.4.1/cd887ac08640cf2537679c64941a35e0/jcraft_core-server.toml",
+                        "path": "config/jcraft_core-server.toml"
+                    }
+                },
+                {
+                    "id": "config/jcraft_core-synced.toml",
+                    "name": "jcraft_core-synced.toml",
+                    "type": "File",
+                    "artifact": {
+                        "size": 436,
+                        "url": "https://sigly.github.io/best-launcher-packs/files/jcraft-26.4.1/cd887ac08640cf2537679c64941a35e0/jcraft_core-synced.toml",
+                        "path": "config/jcraft_core-synced.toml"
+                    }
+                },
+                {
+                    "id": "config/jcraft_infinity_menu_last.txt",
+                    "name": "jcraft_infinity_menu_last.txt",
+                    "type": "File",
+                    "artifact": {
+                        "size": 24,
+                        "url": "https://sigly.github.io/best-launcher-packs/files/jcraft-26.4.1/e7cf19c9a5fdc8b6955c48e2ad617d19/jcraft_infinity_menu_last.txt",
+                        "path": "config/jcraft_infinity_menu_last.txt"
+                    }
+                },
+                {
+                    "id": "config/jcraft_pack_extras.json",
+                    "name": "jcraft_pack_extras.json",
+                    "type": "File",
+                    "artifact": {
+                        "size": 621,
+                        "url": "https://sigly.github.io/best-launcher-packs/files/jcraft-26.4.1/b5a28b9a37af176a3d40eba5ff393ab7/jcraft_pack_extras.json",
+                        "path": "config/jcraft_pack_extras.json"
+                    }
+                },
+                {
+                    "id": "config/jcraft_part1.properties",
+                    "name": "jcraft_part1.properties",
+                    "type": "File",
+                    "artifact": {
+                        "size": 145,
+                        "url": "https://sigly.github.io/best-launcher-packs/files/jcraft-26.4.1/efbebcfb9e5941e5623c1a434a147759/jcraft_part1.properties",
+                        "path": "config/jcraft_part1.properties"
+                    }
+                },
+                {
+                    "id": "config/jcraft_part2.properties",
+                    "name": "jcraft_part2.properties",
+                    "type": "File",
+                    "artifact": {
+                        "size": 1132,
+                        "url": "https://sigly.github.io/best-launcher-packs/files/jcraft-26.4.1/e7f07e290c57c66ab8568551e687529e/jcraft_part2.properties",
+                        "path": "config/jcraft_part2.properties"
+                    }
+                },
+                {
+                    "id": "config/jcraft_part2_flame_emperor.properties",
+                    "name": "jcraft_part2_flame_emperor.properties",
+                    "type": "File",
+                    "artifact": {
+                        "size": 2831,
+                        "url": "https://sigly.github.io/best-launcher-packs/files/jcraft-26.4.1/2acaf470e03b11750fd86f7c43e71f88/jcraft_part2_flame_emperor.properties",
+                        "path": "config/jcraft_part2_flame_emperor.properties"
+                    }
+                },
+                {
+                    "id": "config/jcraft_part2_light_king.properties",
+                    "name": "jcraft_part2_light_king.properties",
+                    "type": "File",
+                    "artifact": {
+                        "size": 1384,
+                        "url": "https://sigly.github.io/best-launcher-packs/files/jcraft-26.4.1/20c665c426b33dfa1178dba9f0ac3fe6/jcraft_part2_light_king.properties",
+                        "path": "config/jcraft_part2_light_king.properties"
+                    }
+                },
+                {
+                    "id": "config/jcraft_part2_quests.properties",
+                    "name": "jcraft_part2_quests.properties",
+                    "type": "File",
+                    "artifact": {
+                        "size": 368,
+                        "url": "https://sigly.github.io/best-launcher-packs/files/jcraft-26.4.1/4cf357703236603c4c2d876343ffd2ad/jcraft_part2_quests.properties",
+                        "path": "config/jcraft_part2_quests.properties"
+                    }
+                },
+                {
+                    "id": "config/jcraft_part2_temple.properties",
+                    "name": "jcraft_part2_temple.properties",
+                    "type": "File",
+                    "artifact": {
+                        "size": 320,
+                        "url": "https://sigly.github.io/best-launcher-packs/files/jcraft-26.4.1/8dd442bf800d4a1683acf9c1186c8c1c/jcraft_part2_temple.properties",
+                        "path": "config/jcraft_part2_temple.properties"
+                    }
+                },
+                {
+                    "id": "config/jcraft_part3_stands-server.properties",
+                    "name": "jcraft_part3_stands-server.properties",
+                    "type": "File",
+                    "artifact": {
+                        "size": 277,
+                        "url": "https://sigly.github.io/best-launcher-packs/files/jcraft-26.4.1/45a8e743a5d79a769569bd094e64c3b6/jcraft_part3_stands-server.properties",
+                        "path": "config/jcraft_part3_stands-server.properties"
+                    }
+                },
+                {
+                    "id": "config/jcraft_part4_stands.properties",
+                    "name": "jcraft_part4_stands.properties",
+                    "type": "File",
+                    "artifact": {
+                        "size": 152,
+                        "url": "https://sigly.github.io/best-launcher-packs/files/jcraft-26.4.1/796a36fb7f71ac144eb66f7e98ef19a9/jcraft_part4_stands.properties",
+                        "path": "config/jcraft_part4_stands.properties"
+                    }
+                },
+                {
+                    "id": "config/jcraft_part4_stands_cheaptrick.properties",
+                    "name": "jcraft_part4_stands_cheaptrick.properties",
+                    "type": "File",
+                    "artifact": {
+                        "size": 469,
+                        "url": "https://sigly.github.io/best-launcher-packs/files/jcraft-26.4.1/c9499565a41fd0876377e00ff192eec7/jcraft_part4_stands_cheaptrick.properties",
+                        "path": "config/jcraft_part4_stands_cheaptrick.properties"
+                    }
+                },
+                {
+                    "id": "config/jcraft_part5_stands.properties",
+                    "name": "jcraft_part5_stands.properties",
+                    "type": "File",
+                    "artifact": {
+                        "size": 148,
+                        "url": "https://sigly.github.io/best-launcher-packs/files/jcraft-26.4.1/ef44770a4fcf14b0f2099178313dafa3/jcraft_part5_stands.properties",
+                        "path": "config/jcraft_part5_stands.properties"
+                    }
+                },
+                {
+                    "id": "config/jcraft_part6_bohemian_rhapsody.json",
+                    "name": "jcraft_part6_bohemian_rhapsody.json",
+                    "type": "File",
+                    "artifact": {
+                        "size": 215,
+                        "url": "https://sigly.github.io/best-launcher-packs/files/jcraft-26.4.1/616e4973414bd789252aa92c6238904b/jcraft_part6_bohemian_rhapsody.json",
+                        "path": "config/jcraft_part6_bohemian_rhapsody.json"
+                    }
+                },
+                {
+                    "id": "config/jcraft_part6_ghost_room.json",
+                    "name": "jcraft_part6_ghost_room.json",
+                    "type": "File",
+                    "artifact": {
+                        "size": 80,
+                        "url": "https://sigly.github.io/best-launcher-packs/files/jcraft-26.4.1/e143fa7097d4584eacb139529dd08b5d/jcraft_part6_ghost_room.json",
+                        "path": "config/jcraft_part6_ghost_room.json"
+                    }
+                },
+                {
+                    "id": "config/jcraft_part6_sky_high.json",
+                    "name": "jcraft_part6_sky_high.json",
+                    "type": "File",
+                    "artifact": {
+                        "size": 22,
+                        "url": "https://sigly.github.io/best-launcher-packs/files/jcraft-26.4.1/cdb445082bdc59f45690accbdb7b355e/jcraft_part6_sky_high.json",
+                        "path": "config/jcraft_part6_sky_high.json"
+                    }
+                },
+                {
+                    "id": "config/jcraft_part6_stands.json",
+                    "name": "jcraft_part6_stands.json",
+                    "type": "File",
+                    "artifact": {
+                        "size": 104,
+                        "url": "https://sigly.github.io/best-launcher-packs/files/jcraft-26.4.1/97e2ac3202a1cff67d3935eb6deefd0a/jcraft_part6_stands.json",
+                        "path": "config/jcraft_part6_stands.json"
+                    }
+                },
+                {
+                    "id": "config/jcraft_part6_universe_reset.json",
+                    "name": "jcraft_part6_universe_reset.json",
+                    "type": "File",
+                    "artifact": {
+                        "size": 79,
+                        "url": "https://sigly.github.io/best-launcher-packs/files/jcraft-26.4.1/fb1c04e258c61b22e06100aaaa8fdb6e/jcraft_part6_universe_reset.json",
+                        "path": "config/jcraft_part6_universe_reset.json"
+                    }
+                },
+                {
+                    "id": "config/jcraft_saw-client.json",
+                    "name": "jcraft_saw-client.json",
+                    "type": "File",
+                    "artifact": {
+                        "size": 94,
+                        "url": "https://sigly.github.io/best-launcher-packs/files/jcraft-26.4.1/666d4344e15d7fefd411b2d96dbca57f/jcraft_saw-client.json",
+                        "path": "config/jcraft_saw-client.json"
+                    }
+                },
+                {
+                    "id": "config/jcraft_scr-client.toml",
+                    "name": "jcraft_scr-client.toml",
+                    "type": "File",
+                    "artifact": {
+                        "size": 567,
+                        "url": "https://sigly.github.io/best-launcher-packs/files/jcraft-26.4.1/82f131093af5b1d4ebb9549bbb9963fa/jcraft_scr-client.toml",
+                        "path": "config/jcraft_scr-client.toml"
+                    }
+                },
+                {
+                    "id": "config/jcraft_scr-common.toml",
+                    "name": "jcraft_scr-common.toml",
+                    "type": "File",
+                    "artifact": {
+                        "size": 671,
+                        "url": "https://sigly.github.io/best-launcher-packs/files/jcraft-26.4.1/23873541fff8ae1441b23980a28095df/jcraft_scr-common.toml",
+                        "path": "config/jcraft_scr-common.toml"
+                    }
+                },
+                {
+                    "id": "config/jcraft_spin_addon-client.json5",
+                    "name": "jcraft_spin_addon-client.json5",
+                    "type": "File",
+                    "artifact": {
+                        "size": 33,
+                        "url": "https://sigly.github.io/best-launcher-packs/files/jcraft-26.4.1/61709e3f6bcfd6418f19e4ddb9dc3cab/jcraft_spin_addon-client.json5",
+                        "path": "config/jcraft_spin_addon-client.json5"
+                    }
+                },
+                {
+                    "id": "config/jcraft_tscompat-common.toml",
+                    "name": "jcraft_tscompat-common.toml",
+                    "type": "File",
+                    "artifact": {
+                        "size": 3168,
+                        "url": "https://sigly.github.io/best-launcher-packs/files/jcraft-26.4.1/cb82313946254e0c140c3863049a40ef/jcraft_tscompat-common.toml",
+                        "path": "config/jcraft_tscompat-common.toml"
+                    }
+                },
+                {
+                    "id": "config/jei/blacklist.json",
+                    "name": "blacklist.json",
+                    "type": "File",
+                    "artifact": {
+                        "size": 19,
+                        "url": "https://sigly.github.io/best-launcher-packs/files/jcraft-26.4.1/78f1a39821342258f73e542d9ea40e0f/blacklist.json",
+                        "path": "config/jei/blacklist.json"
+                    }
+                },
+                {
+                    "id": "config/jei/client/default/jei-client.ini",
+                    "name": "jei-client.ini",
+                    "type": "File",
+                    "artifact": {
+                        "size": 16974,
+                        "url": "https://sigly.github.io/best-launcher-packs/files/jcraft-26.4.1/a31ac9d46b1aa09a1a9d2079f1de84e9/jei-client.ini",
+                        "path": "config/jei/client/default/jei-client.ini"
+                    }
+                },
+                {
+                    "id": "config/jei/client/default/jei-colors.ini",
+                    "name": "jei-colors.ini",
+                    "type": "File",
+                    "artifact": {
+                        "size": 1655,
+                        "url": "https://sigly.github.io/best-launcher-packs/files/jcraft-26.4.1/d91575351ff8a83528a98a215b127bdb/jei-colors.ini",
+                        "path": "config/jei/client/default/jei-colors.ini"
+                    }
+                },
+                {
+                    "id": "config/jei/client/default/jei-debug.ini",
+                    "name": "jei-debug.ini",
+                    "type": "File",
+                    "artifact": {
+                        "size": 1174,
+                        "url": "https://sigly.github.io/best-launcher-packs/files/jcraft-26.4.1/da1cc755422f3aa23e559f19828b13f0/jei-debug.ini",
+                        "path": "config/jei/client/default/jei-debug.ini"
+                    }
+                },
+                {
+                    "id": "config/jei/client/default/jei-mod-id-format.ini",
+                    "name": "jei-mod-id-format.ini",
+                    "type": "File",
+                    "artifact": {
+                        "size": 863,
+                        "url": "https://sigly.github.io/best-launcher-packs/files/jcraft-26.4.1/c886f44e6e70c67b4dec1fd9a14121da/jei-mod-id-format.ini",
+                        "path": "config/jei/client/default/jei-mod-id-format.ini"
+                    }
+                },
+                {
+                    "id": "config/jei/client/ingredient-list-mod-sort-order.ini",
+                    "name": "ingredient-list-mod-sort-order.ini",
+                    "type": "File",
+                    "artifact": {
+                        "size": 449,
+                        "url": "https://sigly.github.io/best-launcher-packs/files/jcraft-26.4.1/9657c161f9b9672d13990d24f53a225d/ingredient-list-mod-sort-order.ini",
+                        "path": "config/jei/client/ingredient-list-mod-sort-order.ini"
+                    }
+                },
+                {
+                    "id": "config/jei/client/ingredient-list-type-sort-order.ini",
+                    "name": "ingredient-list-type-sort-order.ini",
+                    "type": "File",
+                    "artifact": {
+                        "size": 149,
+                        "url": "https://sigly.github.io/best-launcher-packs/files/jcraft-26.4.1/934fb7b4a71a9f6340636713ae20f82f/ingredient-list-type-sort-order.ini",
+                        "path": "config/jei/client/ingredient-list-type-sort-order.ini"
+                    }
+                },
+                {
+                    "id": "config/jei/client/recipe-category-sort-order.ini",
+                    "name": "recipe-category-sort-order.ini",
+                    "type": "File",
+                    "artifact": {
+                        "size": 530,
+                        "url": "https://sigly.github.io/best-launcher-packs/files/jcraft-26.4.1/de3c4e8eb09928e88d71adc293512579/recipe-category-sort-order.ini",
+                        "path": "config/jei/client/recipe-category-sort-order.ini"
+                    }
+                },
+                {
+                    "id": "config/jei/server/world/default/jei-server.ini",
+                    "name": "jei-server.ini",
+                    "type": "File",
+                    "artifact": {
+                        "size": 760,
+                        "url": "https://sigly.github.io/best-launcher-packs/files/jcraft-26.4.1/c1f5437bf7e20ff95a4a00cb7369b21d/jei-server.ini",
+                        "path": "config/jei/server/world/default/jei-server.ini"
+                    }
+                },
+                {
+                    "id": "config/jojo_guns_german.properties",
+                    "name": "jojo_guns_german.properties",
+                    "type": "File",
+                    "artifact": {
+                        "size": 930,
+                        "url": "https://sigly.github.io/best-launcher-packs/files/jcraft-26.4.1/46faaadde2738d507cf5e02c4d178e0b/jojo_guns_german.properties",
+                        "path": "config/jojo_guns_german.properties"
+                    }
+                },
+                {
+                    "id": "config/mezz_config/client/default/settings.ini",
+                    "name": "settings.ini",
+                    "type": "File",
+                    "artifact": {
+                        "size": 1452,
+                        "url": "https://sigly.github.io/best-launcher-packs/files/jcraft-26.4.1/18753ae443123c75636ab3cdd455bbc1/settings.ini",
+                        "path": "config/mezz_config/client/default/settings.ini"
+                    }
+                },
+                {
+                    "id": "config/terrablender.toml",
+                    "name": "terrablender.toml",
+                    "type": "File",
+                    "artifact": {
+                        "size": 988,
+                        "url": "https://sigly.github.io/best-launcher-packs/files/jcraft-26.4.1/f833bc1281a0152f4e2abf27ee1ad512/terrablender.toml",
+                        "path": "config/terrablender.toml"
+                    }
+                }
+            ]
+        }
+    ]
+}

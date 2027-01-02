@@ -1,0 +1,73 @@
+#Time stop range over entities, in blocks from the point where time was stopped.
+#JCraft uses 96 for both. Above the simulation distance it has no effect.
+[range]
+	#Horizontal range (X/Z).
+	#Range: 16 ~ 256
+	horizontal = 96
+	#Vertical range (Y).
+	#Range: 16 ~ 256
+	vertical = 96
+
+#Walk in stopped time: while frozen by someone else's time stop, press your own time stop key to spend it and move in theirs.
+[counter]
+	enabled = true
+	#Extra ticks of freedom on top of the move's windup, in case the time stop takes a while to start.
+	#Range: 0 ~ 100
+	extraTicks = 10
+	#If your time stop ends while someone else's is still running, you slow down over this many ticks
+	#before being frozen (20 ticks = 1 second). 0 disables it.
+	#Range: 0 ~ 100
+	slowdownTicks = 20
+	#Lets you activate your time stop while Dazed, e.g. while being hit by a barrage.
+	#It is instant and removes the Dazed effect.
+	dazedEscape = true
+	#Chance (0 to 1) that a mob with a time stop available uses it each time a hit dazes it.
+	#Range: 0.0 ~ 1.0
+	mobEscapeChance = 0.15
+
+#Cancel your own time stop by pressing its key again while it lasts.
+[cancel]
+	enabled = true
+	#Ticks that must pass after the time stop starts before it can be cancelled (10 ticks = half a second).
+	#Prevents cancelling it with the same key press or a double click.
+	#Range: 0 ~ 100
+	minTicks = 10
+	#true: the cooldown is reduced according to how much of the time stop you used. false: the full cooldown applies even if you cancel.
+	proportionalCooldown = true
+	#With proportionalCooldown, the cooldown never drops below this percentage of the full cooldown.
+	#Prevents cancelling right away and repeating to stop time many more times.
+	#Range: 0 ~ 100
+	minCooldownPercent = 50
+
+#Grab frozen entities with right click and an empty hand during your own time stop.
+[grab]
+	enabled = true
+	#Allow grabbing frozen players and their Stands.
+	players = true
+	#Maximum grab distance, in blocks.
+	#Range: 2.0 ~ 16.0
+	reach = 6.0
+	#Allow grabbing frozen projectiles (arrows, knives, tridents...).
+	projectiles = true
+	#When you release a projectile with a click, it flies where you aim once time resumes.
+	redirectProjectiles = true
+
+#The time stop grows with practice, like DIO: it starts shorter and reaches its normal duration with use.
+#Tracked per player and per Stand. Mobs always use the full duration.
+#Star Platinum and Star Platinum: The World are skipped if JCraft Additions is installed, since it already does this for them.
+[practice]
+	#Off unless you turn it on.
+	practiceOn = false
+	#Duration of the first time stop, as a percentage of the normal duration.
+	#Range: 5 ~ 100
+	startPercent = 50
+	#Uses needed to reach the normal duration.
+	#Range: 1 ~ 1000
+	usesToMaster = 20
+	#Stands whose time stop grows with practice. All others always last what /jconfig says.
+	#The World goes from half (5 s) to the full duration (10 s).
+	stands = ["jcraft_core:the_world"]
+	#Only with JCraft Additions. true: TSO leaves Additions' sptw_upgradable_timestop alone (new worlds start with it on).
+	#false: it always lasts jcraft_core:sptw_time_stop_duration from /jconfig. Applied every time a world loads.
+	sptwUpgradable = false
+

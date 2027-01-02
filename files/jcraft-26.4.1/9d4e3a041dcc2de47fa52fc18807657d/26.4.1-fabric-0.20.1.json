@@ -1,0 +1,1 @@
+{"id":"26.4.1-fabric-0.20.1","inheritsFrom":"26.4.1","type":"release","mainClass":"net.fabricmc.loader.impl.launch.knot.KnotClient","arguments":{"game":[],"jvm":["-XX:+UnlockDiagnosticVMOptions","-XX:-UseBASE64Intrinsics","-DFabricMcEmu= net.minecraft.client.main.Main "]},"libraries":[]}

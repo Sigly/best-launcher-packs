@@ -1,0 +1,7 @@
+{
+  "name_key": "event.jcraft_core.my_event",
+  "weight": 10,
+  "luck_multiplier": 2.0,
+  "analysis_speed_multiplier": 2.0,
+  "exclusive_objects": [ "jcraft_core:my_comet" ]
+}

@@ -1,0 +1,20 @@
+{
+  "twhvPrimaryColor": 16777215,
+  "twhvSecondaryColor": 16777215,
+  "twhvAccentColor": 16777215,
+  "playRetiredOnPlayerDeath": false,
+  "playRetiredOnStandKill": false,
+  "kingCrimsonEnglishVa": false,
+  "unusualParticleFeetOrigin": false,
+  "disableParalyzedFirstPersonAnimations": false,
+  "hidePrivateSkins": false,
+  "skinMenuColumns": 0,
+  "skinMenuSort": "alphabetical",
+  "starPlatinumTimestopControls": "DEFAULT",
+  "d4cLoveTrainGrip": "EBONY",
+  "d4cLoveTrainBody": "STEEL",
+  "d4cLoveTrainBeamMode": "DEFAULT",
+  "d4cLoveTrainBeamColor": 16775080,
+  "showAddonSkins": true,
+  "disableModrinthPopup": false
+}
